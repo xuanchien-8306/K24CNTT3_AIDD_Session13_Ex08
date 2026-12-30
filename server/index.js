@@ -153,7 +153,7 @@ createServer(async (request, response) => {
     const conflictDates = [];
     const availableDates = [];
     for (const candidateDate of candidateDates) {
-      if (clashStmt.get(roomId, date, endTime, startTime)) {
+      if (clashStmt.get(roomId, candidateDate, endTime, startTime)) {
         conflictDates.push(candidateDate);
       } else {
         availableDates.push(candidateDate);
