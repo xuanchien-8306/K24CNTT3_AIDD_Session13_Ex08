@@ -1,0 +1,2 @@
+Step 1 (Hà đặt lịch lặp 3 tuần từ 2027-03-22 09:00-10:00 Phòng Sen): 201 {"ok":true,"createdCount":3,"seriesId":"3473acc8-12a4-4ceb-8e52-446f9c3a29a2","dates":["2027-03-22","2027-03-29","2027-04-05"]}
+Step 2 (Minh đặt lịch lẻ 2027-03-29 09:00-10:00 Phòng Sen): 409 {"error":"Phòng đã có người đặt trong giờ này"}
